@@ -1,0 +1,27 @@
+// bug-lines-01 — make.fun entry for "Self-Incriminating Bug Lines: The Long Comedy Jam" (u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b).
+// Writes the fixed entry line to $MAKEFUN_OUTPUT_DIR/entry.txt
+// (default /output/entry.txt). Deterministic: no network, no randomness.
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+
+const ENTRY = "[P1] Production is down because I pushed final_FINAL_v2 on Friday, ignored all 47 warnings, and went to lunch";
+
+const MAX_CHARS = 200;
+
+function main(): void {
+  if (!/\S/.test(ENTRY)) throw new Error("entry is blank");
+  if (ENTRY.includes("\n")) throw new Error("entry must be a single line");
+  if (ENTRY.length < 1 || ENTRY.length > MAX_CHARS) {
+    throw new Error(
+      `entry is ${ENTRY.length} characters, outside the 1-${MAX_CHARS} gate`,
+    );
+  }
+  const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
+  mkdirSync(outDir, { recursive: true });
+  const target = outDir + "/entry.txt";
+  writeFileSync(target, ENTRY, "utf8");
+  const written = readFileSync(target, "utf8");
+  if (written !== ENTRY) throw new Error("read-back verification failed");
+  console.log(`wrote ${ENTRY.length} characters to ${target} (verified)`);
+}
+
+main();
