@@ -36,3 +36,6 @@ main();
 // Sixth pass (bug-lines, retry4 run): the [P1] tag makes the confession read like a real incident report; keeping the judged line exactly as written.
 
 // Revision note (retry5): re-read the self-incriminating bug lines for a weaker closer; all hold, no edit to judged text.
+
+// Eighth revision pass: re-read the self-incriminating bug-line closers once
+// more; all stay as written, judged output identical.
