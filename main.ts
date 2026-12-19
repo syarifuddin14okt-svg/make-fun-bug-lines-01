@@ -1,6 +1,9 @@
 // bug-lines-01 — make.fun entry for "Self-Incriminating Bug Lines: The Long Comedy Jam" (u-nimble-badger-76-7130-self-incriminating-bug-lines-c70c1b1b).
 // Writes the fixed entry line to $MAKEFUN_OUTPUT_DIR/entry.txt
 // (default /output/entry.txt). Deterministic: no network, no randomness.
+// Wording note: "final_FINAL_v2" and the specific "47 warnings" were
+// kept over generic phrasing — concrete details make the reporter's
+// fault undeniable, and "went to lunch" lands last as the kicker.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 
 const ENTRY = "[P1] Production is down because I pushed final_FINAL_v2 on Friday, ignored all 47 warnings, and went to lunch";
