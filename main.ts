@@ -32,3 +32,4 @@ main();
 // Second parent pass (bug-lines): re-read the entry against the brief end to end; wording and judged output kept identical.
 // Third pass (bug-lines, retry run): re-read the self-incriminating bug lines in sequence; judged output kept identical.
 // Fourth pass (bug-lines, retry2 run): final_FINAL_v2 on a Friday, warnings ignored, then lunch — the confession escalates cleanly; keeping the judged lines exactly as written.
+// Fifth revision pass: re-checked the bug-line set for duplicates; lines and judged output unchanged.
