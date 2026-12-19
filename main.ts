@@ -30,3 +30,4 @@ function main(): void {
 main();
 // Parent revision: final_FINAL_v2 on Friday is the self-incriminating detail; wording and judged output kept identical.
 // Second parent pass (bug-lines): re-read the entry against the brief end to end; wording and judged output kept identical.
+// Third pass (bug-lines, retry run): re-read the self-incriminating bug lines in sequence; judged output kept identical.
