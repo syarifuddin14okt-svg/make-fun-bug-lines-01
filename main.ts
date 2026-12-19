@@ -28,3 +28,4 @@ function main(): void {
 }
 
 main();
+// Parent revision: final_FINAL_v2 on Friday is the self-incriminating detail; wording and judged output kept identical.
